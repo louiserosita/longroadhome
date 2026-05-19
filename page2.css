@@ -1,0 +1,84 @@
+
+
+
+
+.link {
+  
+  color: blue;
+  text-decoration: underline;
+  font-size: 18px;
+}
+
+body {
+  text-align: center;
+}
+
+.link {
+  display: block;
+  margin: 10px 0;
+  color: blue;
+  text-decoration: underline;
+}
+
+.pijl {
+  top: 74%;
+  left: 10%;
+  width: 10%;
+}
+
+.scharnhorst {
+  top: 20px;
+  left: 50px;
+
+}
+
+.vestfjord {
+  top: 40px;
+  left: 50px;
+  
+}
+
+.orka {
+  top: 150px;
+  left: 50px;
+}
+
+.patroon {
+  top: 200px;
+  left: 50%;
+}
+
+.electronic {
+  top: 260px;
+  left: 50px;
+}
+
+.sci-fi {
+  top: 320px;
+  left: 50%;
+}
+
+.frankenstein {
+  top: 380px;
+  left: 50px;
+}
+
+.monster {
+  top: 440px;
+  left: 50;
+}
+
+.schwizgebel {
+  top: 500px;
+  left: 50px;
+}
+
+.onp {
+  top: 560px;
+  left: 50%;
+}
+
+.magic {
+  top: 620px;
+  left: 50%;
+}
